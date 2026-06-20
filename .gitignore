@@ -1,0 +1,6 @@
+# secrets / local config
+.env
+.env.*
+
+# build output
+/bin/
